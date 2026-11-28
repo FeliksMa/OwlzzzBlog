@@ -2,16 +2,22 @@
 :root {
   --card-border-radius: 30px;
   --section-separation: 50px;
+
+  // 页面滚动条使用透明轨道，滑块颜色随主题切换。
+  --page-scrollbar-thumb: rgb(32 40 54 / 30%);
+  scrollbar-color: var(--page-scrollbar-thumb) transparent;
+  scrollbar-width: thin;
 }
 
 :root[data-scheme="light"] {
   --body-background: #f4f1ed;
   --card-background: #f4efe3;
-  --accent-color: #465b78;
+  --accent-color: #4f6079;
 }
 
 :root[data-scheme="dark"] {
   --body-background: #303030;
   --card-background: #3d4a64;
+  --page-scrollbar-thumb: rgb(230 234 242 / 25%);
   --accent-color: #ecf0f1;
 }
