@@ -1,0 +1,8 @@
+// 背景图由 Hugo 按模式加载。当前模式缺图时，显示主题底色。
+body {
+  background-image: var(--wallpaper-layers, none);
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}

@@ -1,0 +1,14 @@
+// 左栏菜单的字号、普通文字颜色和选中颜色。
+#main-menu {
+  font-size: 1.7rem;
+}
+
+:root[data-scheme="light"] #main-menu {
+  --body-text-color: #53617a;
+  --accent-color: #273c60;
+}
+
+:root[data-scheme="dark"] #main-menu {
+  --body-text-color: #dbe4f3;
+  --accent-color: #ffffff;
+}

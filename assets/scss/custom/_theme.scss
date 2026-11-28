@@ -1,0 +1,17 @@
+// 全站共用的圆角、间距和明暗配色。
+:root {
+  --card-border-radius: 30px;
+  --section-separation: 50px;
+}
+
+:root[data-scheme="light"] {
+  --body-background: #f4f1ed;
+  --card-background: #f4efe3;
+  --accent-color: #465b78;
+}
+
+:root[data-scheme="dark"] {
+  --body-background: #303030;
+  --card-background: #3d4a64;
+  --accent-color: #ecf0f1;
+}

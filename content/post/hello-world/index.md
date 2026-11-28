@@ -1,20 +1,37 @@
 ---
 title: Hello World
-description: Welcome to Hugo Theme Stack
+description: 第一篇文字
 slug: hello-world
-date: 2022-03-06 00:00:00+0000
+date: 2026-11-28 00:00:00+0000
 image: cover.jpg
 categories:
-    - Example Category
+    - 碎碎念
 tags:
-    - Example Tag
-weight: 1       # You can add weight to some posts to override the default sorting (date descending)
+    - Blog搭建
+weight: 1
 ---
 
-Welcome to Hugo theme Stack. This is your first post. Edit or delete it, then start writing!
+いらっしゃいます！
 
-For more information about this theme, check the documentation: https://stack.jimmycai.com/
+这里是Owlzzz的Blog！之后将试图在这里捣鼓一些个人主页的搭建和设计，记录一些思考和留存一些文字。或许本质是个开源笔记本as well as日记本，有些想法有些产出总是好的。
 
-Want a site like this? Check out [hugo-theme-stack-stater](https://github.com/CaiJimmy/hugo-theme-stack-starter)
+**为什么要搭这个博客呢**
+
+古早时代个人主页和博客似乎是一些看起来很geek的程序员会搓的东西，凭借坚韧不拔的熬夜术和一对手一个脑硬生生用复杂的页面设计语言搓出来一个花里胡哨的界面，首先看起来就很fancy，展现自己高技术力。其次更新一些自己科研的小技术，小工具，以及展现二刺猿属性，实是同性交友的好方式，看似友链，其实是兄弟你好香。
+
+但是首先笔者并不是什么CS技术宅，甚至半个信科学生可能都算不上，其次展现技术力的环节已经被AI贴着脸碾过去了。笔者也就花了一两个下午和codex大人劲爆交互搓出来一个自己看起来还算满意的界面。*（鸣谢[Elainafan](https://www.elainafan.one/)大人，相当部分内容都是照着半抄半改的）* 
+
+所以有意义的事情更可能是后者，记录和留存。话虽如此，我似乎一直都没有写日记的习惯，记笔记也还是很喜欢古法手写，然后仰望那些人眼编译随堂手敲Latex记笔记的大佬。本来还想过要不要开一个什么读书文字分享之类的栏目，但是一直都是手抄，感觉键盘敲出来的东西总会减损一些分量和质感，一个重要原因可能是键盘打字太快了，手比脑子还快，就没法用思维和什么真正有趣的内容对话。
+
+这个时代很快，我们可以同时开10个agent跑任务，最后发现其实限速步是自己的脑子：学东西的时候不管AI整理的速通资料再条理分明，都还是要从这个笨蛋大脑输进去才能应付考试；AI能瞬间输出巨量的文字，阅读和处理能力反而跟不上，以至于看着AI长而详细的回答竟然有些畏惧。\
+基于本身就飞速的计算机和网络，用已经跟不上进度的脑子，花长一些的时间来搭个站，逼自己花四十分钟写一篇思考，或者把一学期学的废料扔在站上，或许反而是一种对自己的回应。
+
+要说自己做点什么东西也算是在这个时代克服虚无的方式，没错确实仅仅是取悦自己罢了。可是换个角度看，或许搭站和书写本身就是目的，而非手段。笔者想到自己玩编曲的经历，明确知道自己技术力不可能沾一点真正专业的边，也不指望通过发歌获得什么流量或者关注甚至于收入，就是自己有想法并且通过鼠标键盘噼噼啪啪敲出来一些能够自我说服是传情达意的东西，或许是自娱自乐，但是这也非常足够了。
+
+自娱自乐也是好娱乐。被焦虑和迷茫裹挟，然后被AI碾碎，被同龄人卷爆。卷不过就算了，躺也不会躺，甚至玩都只能躺在床上不停地刷一条条AI短视频，然后获得空腐的大脑。会娱乐而找到让自己不抑郁不虚无的方式，这怎么不算一种能力呢？
+
+那这个小站大概就是自娱自乐之下的产物吧
+
+
 
 > Photo by [Pawel Czerwinski](https://unsplash.com/@pawel_czerwinski) on [Unsplash](https://unsplash.com/)

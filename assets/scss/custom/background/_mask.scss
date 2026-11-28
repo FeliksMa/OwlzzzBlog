@@ -1,0 +1,8 @@
+// rgba() 最后一个数字是遮罩不透明度：0 是透明，1 是完全盖住。
+:root[data-scheme="light"] {
+  --wallpaper-mask: rgba(237, 209, 217, 0.2);
+}
+
+:root[data-scheme="dark"] {
+  --wallpaper-mask: rgba(70, 74, 83, 0.2);
+}

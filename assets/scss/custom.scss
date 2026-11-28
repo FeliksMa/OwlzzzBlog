@@ -1,3 +1,49 @@
-/*
-    You can add your own custom styles here.
-*/
+// 全站主题
+@import "custom/theme";
+
+// 左栏导航
+@import "custom/navigation";
+
+// 页面背景和遮罩
+@import "custom/background/image";
+@import "custom/background/mask";
+
+// 正文排版和文章封面
+@import "custom/article/typography";
+@import "custom/article/cover";
+
+.section-card .category-cover {
+  flex: 0 0 min(260px, 45%);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.template-archives header .subsection-list {
+  overflow: visible;
+  margin: 0;
+  -webkit-mask-image: none;
+  mask-image: none;
+  animation: none;
+
+  .article-list--tile {
+    --article-tile-width: 480px;
+    --article-tile-height: 240px;
+
+    width: 100%;
+    padding: 0;
+    flex-wrap: wrap;
+
+    > article {
+      max-width: 100%;
+    }
+
+    // 覆盖主题给图卡写入的渐变，只在标题下方留一点阴影。
+    > article.has-image .article-details {
+      background: linear-gradient(to top, rgb(0 0 0 / 0.36), transparent 40%) !important;
+    }
+  }
+}

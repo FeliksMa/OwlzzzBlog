@@ -1,0 +1,11 @@
+{{- range $scheme := slice "light" "dark" -}}
+    {{- with resources.GetMatch (printf "background/%s.{jpg,jpeg,png,webp,avif}" $scheme) -}}
+<style>
+:root[data-scheme="{{ $scheme }}"] {
+    --wallpaper-layers:
+        linear-gradient(var(--wallpaper-mask, transparent), var(--wallpaper-mask, transparent)),
+        url("{{ .RelPermalink }}");
+}
+</style>
+    {{- end -}}
+{{- end -}}

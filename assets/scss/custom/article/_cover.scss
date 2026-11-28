@@ -1,0 +1,31 @@
+// 首页和文章详情页用原比例，宽度和高度各有上限。
+.article-list article,
+.article-page .main-article .article-header {
+  .article-image {
+    > a {
+      display: block;
+    }
+
+    img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      margin-inline: auto;
+      object-fit: contain;
+    }
+  }
+}
+
+.article-list article .article-image img {
+  max-height: var(--article-image-height);
+}
+
+.article-page .main-article .article-header .article-image img {
+  max-height: min(65vh, 680px);
+}
+
+.article-list--compact article .article-image img.article-cover-thumbnail {
+  display: block;
+  object-fit: contain;
+}
