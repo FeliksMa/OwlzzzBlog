@@ -50,8 +50,13 @@ SortBy              = "default"
 
 ## Comments
 [comments]
-    enabled  = true
-    provider = "disqus"
+    enabled = true
+    provider = "giscus"
 
-    # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
-    # Copy the configurations you need from there and paste it here.
+    [comments.giscus]
+        repo = "FeliksMa/OwlzzzBlog"
+        repoID = "R_kgDOV3YH7A"
+        category = "Announcements"
+        categoryID = "DIC_kwDOV3YH7M4DMqNM"
+        mapping = "pathname"
+        lang = "zh-CN"

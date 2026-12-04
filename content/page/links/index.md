@@ -16,7 +16,7 @@ menu:
         params:
             icon: link
 
-comments: false
+comments: true
 ---
 
 欢迎和本站建立友链链接！
@@ -26,9 +26,9 @@ This page's frontmatter:
 
 ```yaml
 title: Owlzzz's Blog
-description: 早上好（哈欠
+description: 早上好啊（哈欠）
 website: https://feliksma.github.io/OwlzzzBlog/
-image: https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+image: "https://feliksma.github.io/OwlzzzBlog/img/Icon.jpg"
 ```
 
 `image` field accepts both local and external images.
