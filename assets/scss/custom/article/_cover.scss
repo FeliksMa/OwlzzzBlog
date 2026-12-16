@@ -80,12 +80,12 @@
   }
 }
 
-// 《Attention is All You Need》正文封面适度放大，边缘淡入卡片底色。
+// 《Attention is All You Need》正文封面铺满卡片宽度，限制高度并保留边缘渐隐。
 .article-page .main-article .article-header .article-image > a[href$="/p/attention-is-all-you-need/"] img {
-  width: min(100%, 84svh, 820px);
+  width: 100%;
   height: auto;
-  max-height: none;
-  aspect-ratio: 1;
+  max-height: 80svh;
+  aspect-ratio: 5 / 4;
   object-fit: cover;
   object-position: center 42%;
   mask-image:
