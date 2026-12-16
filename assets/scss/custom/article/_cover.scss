@@ -79,3 +79,17 @@
     );
   }
 }
+
+// 《Attention is All You Need》正文封面适度放大，边缘淡入卡片底色。
+.article-page .main-article .article-header .article-image > a[href$="/p/attention-is-all-you-need/"] img {
+  width: min(100%, 84svh, 820px);
+  height: auto;
+  max-height: none;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 42%;
+  mask-image:
+    linear-gradient(to bottom, transparent, #000 2% 90%, transparent),
+    linear-gradient(to right, transparent, #000 2.5% 97.5%, transparent);
+  mask-composite: intersect;
+}
